@@ -1,5 +1,19 @@
 [
   {
+    "title": "Review: where does nutrition fit in family-based treatment for teens with anorexia?",
+    "source": "European Eating Disorders Review",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43158270/",
+    "date": "2026-12-09",
+    "summary": "Researchers reviewed 54 papers on how food and dietitian support are built into family-based treatment for children and teenagers with anorexia nervosa. Professional guidance strongly supports dietitians being involved, but there is little hard evidence on exactly which nutrition approaches work best. Getting nutrition back on track early is linked with better outcomes, though how nutritional care contributes to that is unclear.",
+    "forParents": "This is a review of existing research rather than a new treatment, so it doesn't change what your team recommends. If you have questions about meals or dietitian support, raise them with your child's treatment team.",
+    "tags": [
+      "treatment",
+      "nutrition",
+      "research"
+    ],
+    "added": "2026-12-10"
+  },
+  {
     "title": "Royal College of Psychiatrists calls for NHS Talking Therapies to include eating disorders",
     "source": "Royal College of Psychiatrists",
     "url": "https://www.rcpsych.ac.uk/news-and-features/latest-news/detail/2026/11/20/rcpsych-calls-for-change-as-people-with-eating-disorders-alone-are-unable-to-access-nhs-talking-therapies",
@@ -13,19 +27,6 @@
     "added": "2026-11-22"
   },
   {
-    "title": "NHS England issues new guidance on children's eating disorder services",
-    "source": "Healthcare Management UK (reporting NHS England guidance)",
-    "url": "https://www.healthcare-management.uk/nhs-overhauls-eating-disorder-services",
-    "date": "2026-01-20",
-    "summary": "NHS England has published new national guidance for children's eating disorder services, reported as developed with Beat and the Royal College of Psychiatrists. It tells professionals not to rely on body size or weight-based thresholds alone when deciding who needs treatment, and to give more weight to behaviour changes and family concerns. Online training is also being offered to teachers, GPs and school nurses to help spot signs earlier.",
-    "forParents": "If you are worried about your child, your concerns should count in an assessment, and weight alone should not decide whether they get help. If you feel you are being turned away, you can point to this guidance and ask for a specialist assessment. This summary is based on news coverage, so check the NHS England guidance itself for exact wording.",
-    "tags": [
-      "services",
-      "family"
-    ],
-    "added": "2026-11-07"
-  },
-  {
     "title": "Compulsive exercise group added to inpatient care: no extra benefit found",
     "source": "Eating and Weight Disorders (journal)",
     "url": "https://openaccess.sgul.ac.uk/id/eprint/118112",
@@ -35,6 +36,19 @@
     "tags": [
       "treatment",
       "research"
+    ],
+    "added": "2026-11-07"
+  },
+  {
+    "title": "NHS England issues new guidance on children's eating disorder services",
+    "source": "Healthcare Management UK (reporting NHS England guidance)",
+    "url": "https://www.healthcare-management.uk/nhs-overhauls-eating-disorder-services",
+    "date": "2026-01-20",
+    "summary": "NHS England has published new national guidance for children's eating disorder services, reported as developed with Beat and the Royal College of Psychiatrists. It tells professionals not to rely on body size or weight-based thresholds alone when deciding who needs treatment, and to give more weight to behaviour changes and family concerns. Online training is also being offered to teachers, GPs and school nurses to help spot signs earlier.",
+    "forParents": "If you are worried about your child, your concerns should count in an assessment, and weight alone should not decide whether they get help. If you feel you are being turned away, you can point to this guidance and ask for a specialist assessment. This summary is based on news coverage, so check the NHS England guidance itself for exact wording.",
+    "tags": [
+      "services",
+      "family"
     ],
     "added": "2026-11-07"
   }
